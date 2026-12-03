@@ -12461,7 +12461,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "4K7"
 			(at 214.63 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14069,7 +14069,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "4K8"
 			(at 390.144 280.924 0)
 			(show_name no)
 			(do_not_autoplace no)
