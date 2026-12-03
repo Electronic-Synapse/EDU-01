@@ -7125,7 +7125,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220n"
 			(at 428.498 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7705,7 +7705,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1a1cba78-c601-4789-a0f1-57e8b747fe51")
 		(property "Reference" "U2"
 			(at 387.35 102.87 0)
@@ -7718,7 +7717,7 @@
 			)
 		)
 		(property "Value" "MCP6004"
-			(at 387.35 113.03 0)
+			(at 391.668 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7981,23 +7980,25 @@
 		(fields_autoplaced yes)
 		(uuid "24a059a4-83b5-4785-8575-0633cb1667bf")
 		(property "Reference" "C12"
-			(at 412.4 256.81 0)
+			(at 410.21 256.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "22n"
-			(at 412.4 259.81 0)
+		(property "Value" "22n *"
+			(at 410.21 259.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
@@ -8849,7 +8850,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220n"
 			(at 404.368 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11271,7 +11272,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "67ab164b-6d61-4658-9f38-f0a32e96e6b9")
 		(property "Reference" "U3"
 			(at 412.75 102.87 0)
@@ -11284,7 +11284,7 @@
 			)
 		)
 		(property "Value" "MCP6004"
-			(at 412.75 113.03 0)
+			(at 417.068 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12866,7 +12866,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220n"
 			(at 378.968 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13022,7 +13022,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220n"
 			(at 206.502 104.394 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14211,7 +14211,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c19c749e-2ffc-493f-a6b9-f4fd28259508")
 		(property "Reference" "U1"
 			(at 361.95 102.87 0)
@@ -14224,7 +14223,7 @@
 			)
 		)
 		(property "Value" "MCP6004"
-			(at 361.95 113.03 0)
+			(at 366.268 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14914,7 +14913,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220n"
 			(at 319.278 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16753,7 +16752,7 @@
 				)
 			)
 		)
-		(property "Value" "22n"
+		(property "Value" "22n *"
 			(at 403.86 310.8 90)
 			(show_name no)
 			(do_not_autoplace no)
