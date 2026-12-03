@@ -8051,7 +8051,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Dual_Separate")
-		(at 400.05 267.97 270)
+		(at 400.05 267.97 90)
+		(mirror x)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8059,7 +8060,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "26fe850a-62d1-407f-883c-6274119f68e0")
 		(property "Reference" "CUTOFF1"
 			(at 400.05 261.62 90)
@@ -8071,7 +8071,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "B100K"
 			(at 400.05 264.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8508,6 +8508,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 132.08 266.7 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8515,28 +8516,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "34009b0d-3d2b-456f-85b6-b1ecd3f3ffce")
 		(property "Reference" "TUNE_2"
-			(at 129.54 265.4299 0)
+			(at 121.158 265.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "B10k"
-			(at 129.54 267.9699 0)
+		(property "Value" "B10K"
+			(at 121.158 267.716 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
@@ -9193,6 +9193,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 254 218.44 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9202,7 +9203,7 @@
 		(dnp no)
 		(uuid "480f600c-a734-4132-9e2f-146862d76745")
 		(property "Reference" "LEVEL_1"
-			(at 254.254 208.534 0)
+			(at 257.556 210.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9212,7 +9213,7 @@
 			)
 		)
 		(property "Value" "B10K"
-			(at 254.254 211.534 0)
+			(at 257.556 213.058 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10837,6 +10838,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 482.6 278.13 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10846,7 +10848,7 @@
 		(dnp no)
 		(uuid "5ecb15a9-3224-4377-b1e3-08cb970146a4")
 		(property "Reference" "MASTER_LEVEL1"
-			(at 487.68 271.018 0)
+			(at 488.95 270.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10856,7 +10858,7 @@
 			)
 		)
 		(property "Value" "A10K"
-			(at 487.426 273.304 0)
+			(at 489.204 272.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12601,6 +12603,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 132.08 321.31 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12608,28 +12611,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a4bc39ae-e741-44be-8b8c-d74e8cf57452")
 		(property "Reference" "TUNE_3"
-			(at 129.54 320.0399 0)
+			(at 121.158 319.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "B10k"
-			(at 129.54 322.5799 0)
+		(property "Value" "B10K"
+			(at 121.158 322.326 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
@@ -12686,6 +12688,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 254 273.05 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12695,7 +12698,7 @@
 		(dnp no)
 		(uuid "a53e3c16-bbd8-4828-a731-485e3dac89c2")
 		(property "Reference" "LEVEL_2"
-			(at 254 263.906 0)
+			(at 257.81 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12705,7 +12708,7 @@
 			)
 		)
 		(property "Value" "B10K"
-			(at 254 266.906 0)
+			(at 257.81 267.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13632,6 +13635,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 254 327.66 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13641,7 +13645,7 @@
 		(dnp no)
 		(uuid "bdd8bce0-f085-4d9e-90c1-1b52a95a3a18")
 		(property "Reference" "LEVEL_3"
-			(at 254 318.262 0)
+			(at 257.81 318.516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13651,7 +13655,7 @@
 			)
 		)
 		(property "Value" "B10K"
-			(at 254 321.262 0)
+			(at 257.81 321.516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13714,6 +13718,7 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 132.08 212.09 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13721,28 +13726,27 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "be0cec6c-4a5d-49a2-b9bc-9d3361efda06")
 		(property "Reference" "TUNE_1"
-			(at 129.54 210.8199 0)
+			(at 121.158 210.566 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "B10k"
-			(at 129.54 213.3599 0)
+		(property "Value" "B10K"
+			(at 121.158 213.106 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Potentiometer_THT:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical"
@@ -14318,7 +14322,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Dual_Separate")
-		(at 379.73 267.97 270)
+		(at 379.73 267.97 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14326,7 +14331,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c4060561-af98-4503-98b9-46d8f719c8d0")
 		(property "Reference" "CUTOFF1"
 			(at 379.73 261.62 90)
@@ -14338,7 +14342,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "B100K"
 			(at 379.73 264.16 90)
 			(show_name no)
 			(do_not_autoplace no)
