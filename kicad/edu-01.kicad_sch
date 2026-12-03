@@ -3149,7 +3149,7 @@
 	)
 	(text "SOFT CLIP"
 		(exclude_from_sim no)
-		(at 359.41 300.736 0)
+		(at 361.95 299.212 0)
 		(effects
 			(font
 				(size 2 2)
@@ -3212,6 +3212,16 @@
 			)
 		)
 		(uuid "7e2fa8b3-1f8d-4f6c-81c6-0eb3678d3157")
+	)
+	(text "* film capacitor"
+		(exclude_from_sim no)
+		(at 430.53 257.048 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8c9bf8b2-339f-4270-968a-633e65cde95a")
 	)
 	(text "VOLUME"
 		(exclude_from_sim no)
@@ -8061,7 +8071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26fe850a-62d1-407f-883c-6274119f68e0")
-		(property "Reference" "CUTOFF1"
+		(property "Reference" "CUTOFF_1"
 			(at 400.05 261.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8190,7 +8200,7 @@
 		(instances
 			(project "edu-01"
 				(path "/0ec77515-b20c-4696-8261-92d4835dc067"
-					(reference "CUTOFF1")
+					(reference "CUTOFF_1")
 					(unit 2)
 				)
 			)
@@ -10924,7 +10934,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14069,7 +14079,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4K8"
+		(property "Value" "4K7"
 			(at 390.144 280.924 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14332,7 +14342,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4060561-af98-4503-98b9-46d8f719c8d0")
-		(property "Reference" "CUTOFF1"
+		(property "Reference" "CUTOFF_1"
 			(at 379.73 261.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14461,7 +14471,7 @@
 		(instances
 			(project "edu-01"
 				(path "/0ec77515-b20c-4696-8261-92d4835dc067"
-					(reference "CUTOFF1")
+					(reference "CUTOFF_1")
 					(unit 1)
 				)
 			)
@@ -15212,7 +15222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4b71a20-4664-45f3-a645-3ea98aa85ec9")
-		(property "Reference" "RES1"
+		(property "Reference" "RES_1"
 			(at 414.02 294.386 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15277,7 +15287,7 @@
 		(instances
 			(project "edu-01"
 				(path "/0ec77515-b20c-4696-8261-92d4835dc067"
-					(reference "RES1")
+					(reference "RES_1")
 					(unit 1)
 				)
 			)
